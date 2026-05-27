@@ -652,7 +652,7 @@ background-size: cover;*/
   /* Add your styles here */
 }
 
-@media (max-width:768px){
+@media(max-width:768px){
 
     .header-carousel-item img{
         display:none !important;
