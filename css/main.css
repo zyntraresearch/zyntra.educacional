@@ -652,10 +652,18 @@ background-size: cover;*/
   /* Add your styles here */
 }
 
-@media (max-width: 768px) {
+@media (max-width:768px){
 
-    .header-carousel-item img {
-        display: none;
+    .header-carousel-item img{
+        display:none !important;
+    }
+
+}
+@media(max-width:768px){
+
+    .header-carousel-item{
+        background:#000;
+        min-height:100vh;
     }
 
 }
