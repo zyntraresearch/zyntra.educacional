@@ -651,3 +651,11 @@ background-size: cover;*/
 .starter-section {
   /* Add your styles here */
 }
+
+@media (max-width: 768px) {
+
+    .header-carousel-item img {
+        display: none;
+    }
+
+}
