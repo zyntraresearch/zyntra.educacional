@@ -1,0 +1,2 @@
+vc-domain-verify=zyntra.ae.org,2fa6cc81004670f69ef2
+vc-domain-verify=www.zyntra.ae.org,c3c64d3fca576135c882
